@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Operator Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+        <h1>Operator Dashboard</h1>
+        <p>View and manage your assigned tanker deliveries.</p>
+
+        <div class="dashboard-box">
+            <h2>My Assigned Deliveries</h2>
+
+            <div id="operator-schedule-list">
+                <p>Loading assigned deliveries...</p>
+            </div>
+        </div>
+
+        <button onclick="localStorage.removeItem('authToken'); localStorage.removeItem('currentUser'); window.location.href='index.html';">
+            Logout
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

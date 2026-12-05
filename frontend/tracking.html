@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tanker Request Tracking</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+        <h1>Tanker Request Tracking</h1>
+
+        <p>Track the current status of your water tanker request.</p>
+
+        <div class="dashboard-box">
+
+            <h2>Request Status</h2>
+
+            <p>
+                Current Status:
+                <strong id="tracking-status">Pending</strong>
+            </p>
+<p id="tracking-details"></p>
+            <div class="tracking-status" id="tracking-steps">
+                <p>✓ Pending</p>
+                <p>○ Approved</p>
+                <p>○ Scheduled</p>
+                <p>○ Assigned</p>
+                <p>○ Out for Delivery</p>
+                <p>○ Delivered</p>
+            </div>
+
+        </div>
+
+        <button onclick="window.location.href='dashboard.html'">
+            Back to Dashboard
+        </button>
+
+    </div>
+<script src="script.js"></script>
+</body>
+</html>

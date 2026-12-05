@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Schedule Deliveries</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+        <h1>Schedule Deliveries</h1>
+        <p>Assign tankers to approved resident requests.</p>
+
+        <div class="dashboard-box">
+            <h2>Create Schedule</h2>
+
+            <label>Select Request</label>
+            <select id="schedule-request">
+                <option value="">Loading requests...</option>
+            </select>
+
+            <label>Select Tanker</label>
+            <select id="schedule-tanker">
+                <option value="">Loading tankers...</option>
+            </select>
+
+            <label>Delivery Date</label>
+            <input type="date" id="schedule-date">
+
+            <label>Start Time</label>
+            <input type="time" id="start-time">
+
+            <label>End Time</label>
+            <input type="time" id="end-time">
+
+            <button onclick="createSchedule()">Create Schedule</button>
+
+            <p id="schedule-message"></p>
+        </div>
+
+        <div class="dashboard-box">
+            <h2>Existing Schedules</h2>
+            <div id="admin-schedule-list">
+                <p>Loading schedules...</p>
+            </div>
+        </div>
+
+        <button onclick="window.location.href='admin-dashboard.html'">
+            Back to Admin Dashboard
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

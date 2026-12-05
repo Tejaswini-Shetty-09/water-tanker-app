@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Manage Tankers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+        <h1>Manage Tankers</h1>
+        <p>Add and view community water tankers.</p>
+
+        <div class="dashboard-box">
+            <h2>Add New Tanker</h2>
+
+            <label>Vehicle Number</label>
+            <input type="text" id="vehicle-no" placeholder="Enter vehicle number">
+
+            <label>Capacity (Litres)</label>
+            <input type="number" id="capacity" placeholder="Enter capacity">
+
+            <button onclick="addTanker()">Add Tanker</button>
+            <p id="tanker-message"></p>
+        </div>
+
+        <div class="dashboard-box">
+            <h2>Registered Tankers</h2>
+            <div id="admin-tanker-list">
+                <p>Loading tankers...</p>
+            </div>
+        </div>
+
+        <button onclick="window.location.href='admin-dashboard.html'">
+            Back to Admin Dashboard
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
