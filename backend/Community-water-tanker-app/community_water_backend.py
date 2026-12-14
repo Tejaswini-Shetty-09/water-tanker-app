@@ -16,7 +16,7 @@ Set environment variables if desired:
     DB_NAME=community_water
     JWT_SECRET=change-this-secret
 
-Run:
+Run:python community_water_backend.py
     python app.py
 """
 
