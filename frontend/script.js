@@ -1,4 +1,4 @@
-const API_BASE_URL = "https://zany-xylophone-vpwggj57xqgxfwqq4-5000.app.github.dev";
+const API_BASE_URL = "https://zany-xylophone-vpwggj57xqgxfwqq4-5000.app.github.dev/";
 async function login() {
     const username = document.getElementById("username").value.trim();
     const password = document.getElementById("password").value;
